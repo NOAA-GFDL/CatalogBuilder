@@ -86,7 +86,7 @@ def crawlLocal(projectdir, dictFilter,dictFilterIgnore,configyaml,slow, zarr=Fal
                if not zarr and not filename.lower().endswith(".nc"):
                    logger.debug("FILE does not end with .nc. Skipping %s", filepath)
                    continue
-               if zarr and "static" in filename:
+               if zarr and "static" in getinfo.strip_zarr_suffix(filename).split("."):
                    logger.debug("Skipping static Zarr store %s", filepath)
                    continue
                #if our filename expectations are not met compared to the output_file_path_template in config, skip the loop. TODO revisit for statics
