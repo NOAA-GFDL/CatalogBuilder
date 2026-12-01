@@ -39,7 +39,7 @@ catalogbuilder = [
 ]
 
 [tool.bumpversion]
-current_version = "2026.01.01"
+current_version = "2026.02.01"
 commit = true
 commit_message = "chore: bump version {current_version} → {new_version}"
 tag = true
