@@ -23,7 +23,7 @@ jobs:
     - name: Spellcheck with codespell
       run: |
         pip install codespell
-        codespell --ignore-words-list="nd,te" --skip="doc/_build/*" doc/
+        codespell --ignore-words-list="nd,te,statics" --skip="doc/_build/*" doc/
 
     - name: Install and use pylint
       run: |
@@ -52,6 +52,9 @@ jobs:
           path: |
             catalogbuilder/cats/gfdl_autotest_from_yaml.json
             catalogbuilder/cats/gfdl_autotest_from_yaml.csv 
+
+    - name: Wait for artifact to propagate
+      run: sleep 15
             
     - name: Download all workflow run artifacts
       uses: actions/download-artifact@v8

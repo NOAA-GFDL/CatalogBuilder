@@ -6,14 +6,16 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "catalogbuilder"
-version = "2026.02.00"
+version = "2026.03.00"
 description = "intake-esm Catalog Generation Utilities"
 readme = "README.md"
 license = "CC-BY-NC-SA-4.0"
+requires-python = ">=3.11"
 dependencies = [
     "pytest",
     "click",
-    "xarray",
+    "xarray>=2025.01.1",
+    "zarr>=3",
     "pandas",
     "jsondiff",
     "intake-esm ==2025.12.12",
@@ -37,7 +39,7 @@ catalogbuilder = [
 ]
 
 [tool.bumpversion]
-current_version = "2026.01.01"
+current_version = "2026.03.00"
 commit = true
 commit_message = "chore: bump version {current_version} → {new_version}"
 tag = true
