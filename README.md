@@ -2,7 +2,7 @@
 
 The GFDL Catalog Builder is a python community package ecosystem that allows users to generate data catalogs compatible with intake-esm.
 
-Data catalogs simplify data discovery by creating customizable, extendable, and queryable catalogs.
+The tool simplifies data discovery by creating customizable, extendable, and queryable catalogs.
 
 CatalogBuilder can generate catalogs for NetCDF inputs and, with the
 ``--zarr`` / ``-z`` CLI flag, for Zarr stores. A directory is treated as a
